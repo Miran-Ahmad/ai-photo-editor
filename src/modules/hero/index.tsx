@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Play, Sparkles, ArrowRight } from "lucide-react";
 import BeforeAfterSlider from "./BeforeAfterSlider";
+import Link from "next/link";
 
 const Hero = () => {
   const scrollToSection = (sectionId: string) => {
@@ -76,24 +77,17 @@ const Hero = () => {
             transition={{ delay: 0.5 }}
             className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
           >
-            <Button
-              variant="hero"
-              size="lg"
-              onClick={() => scrollToSection("editor")}
-              className="group text-white"
-            >
-              <Play className="h-5 w-5 mr-2 group-hover:animate-pulse" />
-              Try Free Now
-            </Button>
-            <Button
-              variant="secondary"
-              size="lg"
-              onClick={() => scrollToSection("editor")}
-              className="group"
-            >
-              Launch App
-              <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
-            </Button>
+            <Link href="/editor" className="flex items-center">
+              <Button
+                variant="hero"
+                size="lg"
+                // onClick={() => scrollToSection("editor")}
+                className="group text-white"
+              >
+                <Play className="h-5 w-5 mr-2 group-hover:animate-pulse" />
+                Get Started
+              </Button>
+            </Link>
           </motion.div>
 
           <motion.div

@@ -1,9 +1,9 @@
 "use client";
 import Footer from "@/components/footer";
-import Editor from "@/modules/editor";
-import Features from "@/modules/features";
+// import Editor from "@/modules/editor";
+// import Features from "@/modules/features";
 import Hero from "@/modules/hero";
-import Pricing from "@/modules/pricing";
+// import Pricing from "@/modules/pricing";
 import { AnimatePresence, motion } from "framer-motion";
 import { CheckCircle, Clock, X } from "lucide-react";
 import React, { useEffect, useState } from "react";
@@ -72,9 +72,9 @@ const Page = () => {
         )}
       </AnimatePresence>
       <Hero />
-      <Features />
-      <Pricing />
-      <Editor />
+      {/* <Features /> */}
+      {/* <Pricing /> */}
+      {/* <Editor /> */}
       <Footer />
     </div>
   );
